@@ -25,7 +25,7 @@ nav.solido{background:rgba(15,13,11,.92);backdrop-filter:blur(14px);border-botto
 .btn.ghost:hover{border-color:var(--ouro);color:var(--ouro2)}
 .btn.sm{padding:12px 18px;font-size:14px}
 .hero{position:relative;min-height:100vh;display:grid;align-items:center;overflow:hidden}
-.hero-bg{position:absolute;inset:-12% 0;background-size:cover;background-position:center;will-change:transform;transform:translate3d(0,0,0) scale(1.06)}
+.hero-bg{position:absolute;inset:-12% 0;background-size:cover;background-position:center;will-change:transform;transform:translate3d(0,0,0) scale(1.06);background-color:#12100d}
 .hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,13,11,.80),rgba(15,13,11,.92) 55%,var(--escuro))}
 .hero-in{position:relative;z-index:2;max-width:1120px;margin:auto;padding:130px 22px 90px;width:100%}
 .selo{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;border-radius:999px;border:1px solid rgba(201,162,39,.36);background:rgba(201,162,39,.10);color:var(--ouro2);font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
@@ -57,12 +57,10 @@ section{padding:92px 0}
 .foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .foto:hover img{transform:scale(1.07)}
 .foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px;font-size:14px;font-weight:700;background:linear-gradient(180deg,transparent,rgba(15,13,11,.94))}
-.foto.vazia{display:grid;place-items:center;text-align:center;padding:20px;border:1px dashed rgba(201,162,39,.42)}
-.foto.vazia span{color:var(--apagado);font-size:14px}
 .trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .trilho::-webkit-scrollbar{display:none}
-.slide{flex:0 0 78%;scroll-snap-align:center;border-radius:18px;overflow:hidden;border:1px solid var(--linha);background:var(--painel);position:relative;aspect-ratio:16/10}
-.slide img{width:100%;height:100%;object-fit:cover}
+.slide{flex:0 0 78%;scroll-snap-align:center;border-radius:18px;overflow:hidden;border:1px solid var(--linha);background:var(--painel);position:relative;aspect-ratio:4/3}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
 .slide b{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(180deg,transparent,rgba(15,13,11,.94));font-size:15px}
 .dica{text-align:center;color:var(--apagado);font-size:13px;margin-top:6px}
 .horario{max-width:620px;margin:auto;background:var(--painel);border:1px solid var(--linha);border-radius:22px;padding:12px 26px}
@@ -151,9 +149,9 @@ footer{border-top:1px solid var(--linha);padding:34px 0 96px;color:var(--apagado
       <p>Passe o dedo nas fotos para deslizar.</p>
     </div>
     <div class="trilho" id="trilho">
-      <figure class="slide"><img src="foto-1.jpg" alt="Ambiente da Barbearia do Tio Z&#233;"><b>Nosso espa&#231;o</b></figure>
-      <figure class="slide"><img src="foto-2.jpg" alt="Avalia&#231;&#227;o no Google na Barbearia do Tio Z&#233;"><b>Avalie no Google</b></figure>
-      <figure class="slide"><img src="foto-1.jpg" alt="Atendimento na Barbearia do Tio Z&#233;"><b>Atendimento</b></figure>
+      <figure class="slide"><img src="foto-2.jpg" alt="Fachada da Barbearia do Tio Z&#233;"><b>Nossa fachada</b></figure>
+      <figure class="slide"><img src="foto-4.jpg" alt="Interior da Barbearia do Tio Z&#233;"><b>Por dentro</b></figure>
+      <figure class="slide"><img src="foto-3.jpg" alt="Edson atendendo um cliente"><b>Edson em a&#231;&#227;o</b></figure>
     </div>
     <p class="dica">Deslize para o lado &rarr;</p>
   </div>
@@ -163,13 +161,13 @@ footer{border-top:1px solid var(--linha);padding:34px 0 96px;color:var(--apagado
   <div class="wrap">
     <div class="cab rv">
       <span class="selo">Galeria</span>
-      <h2>Mande sua foto: ela entra aqui</h2>
-      <p>Estes espa&#231;os est&#227;o reservados para as fotos dos cortes e do espa&#231;o. Ao passar o dedo, as imagens respondem ao toque.</p>
+      <h2>O trabalho que sai daqui</h2>
+      <p>Fotos reais do espa&#231;o e dos cortes. Ao passar o dedo, as imagens respondem ao toque.</p>
     </div>
     <div class="galeria" id="galeria">
-      <figure class="foto inclina"><img src="foto-1.jpg" alt="Ambiente"><figcaption>Ambiente climatizado</figcaption></figure>
-      <figure class="foto inclina"><img src="foto-2.jpg" alt="Avalia&#231;&#227;o"><figcaption>Avalia&#231;&#227;o no Google</figcaption></figure>
-      <figure class="foto vazia rv-z"><span>Aguardando foto do corte</span></figure>
+      <figure class="foto inclina"><img src="foto-5.jpg" alt="Letreiro da Barbearia do Tio Z&#233;"><figcaption>Nosso letreiro</figcaption></figure>
+      <figure class="foto inclina"><img src="foto-6.jpg" alt="Bancada com m&#225;quinas e tesouras"><figcaption>Nossa bancada</figcaption></figure>
+      <figure class="foto inclina"><img src="foto-7.jpg" alt="Corte com desenho na nuca"><figcaption>Corte com desenho</figcaption></figure>
     </div>
   </div>
 </section>
@@ -243,8 +241,7 @@ footer{border-top:1px solid var(--linha);padding:34px 0 96px;color:var(--apagado
 var nav = document.getElementById('nav');
 var heroBg = document.getElementById('heroBg');
 var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var FOTO_HERO = 'foto-1.jpg';
-heroBg.style.backgroundImage = "url('" + FOTO_HERO + "')";
+heroBg.style.backgroundImage = "url('foto-2.jpg')";
 function onScroll(){
   var y = window.scrollY || document.documentElement.scrollTop;
   nav.classList.toggle('solido', y > 40);
